@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="estado_fondo">#FDECEA</color>
+    <color name="estado_texto">#B3261E</color>
+</resources>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Empleados</string>
+    <string name="titulo_lista">Empleados</string>
+    <string name="buscar_hint">Buscar por nombre o departamento</string>
+    <string name="agregar_empleado">Agregar empleado</string>
+    <string name="sin_conexion">Sin conexión a Firebase. Se muestran los últimos datos; los cambios se sincronizarán al reconectar.</string>
+    <string name="sin_empleados">Aún no hay empleados. Pulsa + para agregar el primero.</string>
+    <string name="sin_resultados">Ningún empleado coincide con la búsqueda.</string>
+    <string name="formato_puesto">%1$s · %2$s</string>
+    <string name="formato_contacto">%1$s · %2$s</string>
+    <string name="error_leer">No se pudo leer la lista: %1$s</string>
+
+    <string name="titulo_nuevo">Nuevo empleado</string>
+    <string name="titulo_editar">Editar empleado</string>
+    <string name="hint_nombre">Nombre</string>
+    <string name="hint_apellido">Apellido</string>
+    <string name="hint_puesto">Puesto</string>
+    <string name="hint_departamento">Departamento</string>
+    <string name="hint_correo">Correo electrónico</string>
+    <string name="hint_telefono">Teléfono (8 a 15 dígitos)</string>
+    <string name="hint_salario">Salario mensual</string>
+    <string name="hint_fecha">Fecha de ingreso (toca para elegir)</string>
+    <string name="guardar">Guardar</string>
+    <string name="eliminar">Eliminar</string>
+    <string name="cancelar">Cancelar</string>
+
+    <string name="error_obligatorio">Campo obligatorio</string>
+    <string name="error_correo">Correo no válido. Ejemplo: nombre@empresa.com</string>
+    <string name="error_telefono">Teléfono no válido. Usa solo números, de 8 a 15 dígitos (puede empezar con +)</string>
+    <string name="error_salario">El salario debe ser un número mayor que 0</string>
+    <string name="error_revisar">Revisa los campos marcados en rojo</string>
+    <string name="aviso_sin_conexion">Sin conexión: el cambio se guardará cuando vuelva Internet</string>
+    <string name="guardado_ok">Empleado guardado correctamente</string>
+    <string name="eliminado_ok">Empleado eliminado</string>
+    <string name="error_guardar">No se pudo guardar: %1$s</string>
+    <string name="error_eliminar">No se pudo eliminar: %1$s</string>
+    <string name="titulo_eliminar">¿Eliminar empleado?</string>
+    <string name="mensaje_eliminar">Se eliminará a %1$s de la base de datos. Esta acción no se puede deshacer.</string>
+    <string name="error_permiso">Permiso denegado por las reglas de Firebase</string>
+    <string name="error_red">Sin conexión a Internet. Inténtalo de nuevo.</string>
+    <string name="error_generico">Error de Firebase: %1$s</string>
+</resources>
